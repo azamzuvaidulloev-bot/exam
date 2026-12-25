@@ -680,3 +680,135 @@
     color: #1b3764;
     border-bottom: 1px solid #1b3764;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+.box75{
+    background-color: white;
+    padding: 100px 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    font-family: sans-serif;
+}
+.box76{
+    width: 390px;
+}
+.box76 h2{
+    font-size: 42px;
+    line-height: 1.15;
+    font-family: serif;
+    color: #1b3764;
+    margin-bottom: 16px;
+}
+.box77{
+    width: 50px;
+    height: 3px;
+    background-color: #ffca42;
+    margin-bottom: 24px;
+}
+.box78{
+    font-size: 17px;
+    line-height: 1.65;
+    color: #969aa0;
+    margin-bottom: 26px;
+}
+.box79{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+.box80{
+    width: 18px;
+    height: 18px;
+    background-color: #ffca42;
+    border-radius: 50%;
+}
+.box81{
+    width: 18px;
+    height: 18px;
+    border: 2px solid #ffca42;
+    border-radius: 50%;
+}
+.box79 p{
+    font-size: 18px;
+    font-family: sans-serif;
+    font-weight: 400;
+    color: #1b3764;
+    margin-left: 8px;
+}
+.box82{
+    font-size: 16px;
+    color: #1b3764;
+}
+.box83{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+.box84{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.box85{
+    width: 290px;
+    background-color: #1b3764;
+    padding: 28px 26px;
+}
+.box86{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+.box86 img{
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+}
+.box87 h3{
+    font-size: 20px;
+    font-family: serif;
+    color: white;
+    margin-bottom: 8px;
+}
+.box88{
+    display: flex;
+    gap: 5px;
+}
+.box89{
+    width: 12px;
+    height: 12px;
+    background-color: #ffca42;
+    border-radius: 50%;
+}
+.box89-empty{
+    width: 10px;
+    height: 10px;
+    border: 1px solid #ffca42;
+    border-radius: 50%;
+}
+.box85 h4{
+    font-size: 19px;
+    font-family: sans-serif;
+    color: white;
+    margin-bottom: 12px;
+}
+.box85 p{
+    font-size: 16px;
+    line-height: 1.55;
+    color: #b4c7e7;
+}
