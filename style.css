@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.box{
+    background-color: #1b3764;
+    color: white;
+    font-family: sans-serif;
+    padding: 25px 60px 60px;
+}
+.box1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+.box2{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+.box3{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.box3 img{
+    width: 28px;
+    height: 28px;
+}
+.box3 p{
+    font-size: 26px;
+    font-weight: 500;
+    color: white;
+}
+
+.box4{
+    display: flex;
+    gap: 10px;
+}
+.box4 img{
+    width: 38px;
+    height: 38px;
+    background-color: white;
+    padding: 10px;
+}
+.box5{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+.box6{
+    display: flex;
+    gap: 30px;
+}
+.box6 bx{
+    color: #ffca42;
+}
+.box6 p{
+    font-size: 16px;
+    color: #f6f8fc;
+}
+.box7 {
+    background-color: #ffca42;
+    color: #1b3764;
+    border: none;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: sans-serif;
+}
+.box8 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+.box9{
+    width: 520px;
+}
+.box10{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+.box10-line{
+    width: 35px;
+    height: 2px;
+    background-color: #ffca42;
+}
+.box10 p{
+    font-size: 20px;
+    font-family: sans-serif;
+    color: white;
+}
+
+.box9 h1{
+    font-size: 58px;
+    line-height: 1.15;
+    font-family: sans-serif;
+    margin-bottom: 24px;
+}
+.box11 {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #b4c7e7;
+    margin-bottom: 36px;
+}
+.box12{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 45px;
+}
+.box13{
+    background-color: #ffca42;
+    color: #1b3764;
+    border: none;
+    padding: 16px 40px;
+    font-size: 17px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+.box14{
+    font-size: 17px;
+    font-family: sans-serif;
+    color: white;
+    border-bottom: 1px solid white;
+    padding-bottom: 4px;
+}
+.box15{
+    display: flex;
+    gap: 45px;
+}
+.box16-top{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 6px;
+}
+.box17{
+    width: 14px;
+    height: 14px;
+    background-color: #ffca42;
+    border-radius: 50%;
+}
+.box16 h3{
+    font-size: 20px;
+    font-family: serif;
+}
+.box16 p{
+    font-size: 16px;
+    color: #b4c7e7;
+    padding-left: 24px;
+}
+.box18 img{
+    width: 500px;
+}
